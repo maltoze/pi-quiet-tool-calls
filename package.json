@@ -18,6 +18,7 @@
     "LICENSE"
   ],
   "pi": {
+    "messages": "read-only",
     "extensions": [
       "./index.ts"
     ]
